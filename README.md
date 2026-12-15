@@ -1,8 +1,13 @@
 # Puzzle it
 its just a simple web game based on avenger endgame in it u have to solve the puzzel to get the poster full image
 
-Play it here:
+it just for tickets by YSWS hack a club
 
+this website is not related with avenger official
+
+
+Play it here:
+ https://sanzuno.github.io/crack-it/
 Made by **SANZUNO** 
 
 
