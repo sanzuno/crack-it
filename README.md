@@ -13,6 +13,7 @@ Made by **SANZUNO**
 | Move | mouse pad, mouse|
 
 ## Screenshots
+![Uploading {1A4F5208-8B44-4928-9B26-98400A6C43AF}.png…]()
 
 
 ### Dependencies
