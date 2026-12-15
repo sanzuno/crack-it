@@ -18,7 +18,8 @@ Made by **SANZUNO**
 | Move | mouse pad, mouse|
 
 ## Screenshots
-![Uploading {1A4F5208-8B44-4928-9B26-98400A6C43AF}.png…]()
+<img width="1879" height="853" alt="{B3894426-DCD5-4DFA-A6F7-5C2FAE769FB1}" src="https://github.com/user-attachments/assets/4626c3e9-6c92-4a75-8199-f951452bd07a" />
+
 
 
 ### Dependencies
